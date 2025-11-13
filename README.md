@@ -2,6 +2,9 @@
 Školní projekt – Web AI vytvořený pomocí umělé inteligence (ChatGPT, DeepSite, Copilot)
 Téma: Umělá inteligence a její vliv na svět
 Prompt (deepsite):
+
+Vytvoř třístránkový web rozdělený do čtyř souborů – tři HTML soubory (index.html, about.html, contact.html) a jeden společný CSS soubor (styles.css). Každá stránka má mít navigaci na ostatní
+
 Vytvoř mi kompletní web v češtině s názvem „Umělá inteligence a její vliv na svět“.
 
 Web musí mít minimálně '3 stránky':
